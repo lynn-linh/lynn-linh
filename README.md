@@ -3,4 +3,4 @@
   <img src="banner-day.png" alt="Lynn Racelo. Graduate student · information systems at UC Berkeley. Calm, cohesive, and a little enchanted. Pixel-art Lynn waving in a forest." width="100%">
 </picture>
 
-🍄 Portfolio: https://lynn-linh.github.io/
+🍄 Portfolio: https://lynn-linh.github.io/ 🍄
